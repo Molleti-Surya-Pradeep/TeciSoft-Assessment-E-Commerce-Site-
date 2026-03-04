@@ -1,0 +1,10 @@
+.cart-item {
+  display: flex;
+  gap: 1rem;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 0;
+}
+.cart-item img {
+  width: 80px;
+  object-fit: contain;
+}
